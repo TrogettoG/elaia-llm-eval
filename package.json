@@ -1,0 +1,19 @@
+{
+  "name": "elaia-llm-eval",
+  "version": "1.0.0",
+  "description": "LLM evaluation framework for Elaia — golden dataset + LLM-as-a-Judge",
+  "type": "module",
+  "scripts": {
+    "eval": "npx tsx scripts/evaluate.ts",
+    "eval:golden": "npx tsx scripts/evaluate.ts --dataset golden",
+    "generate": "npx tsx scripts/generate_tests.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2"
+  }
+}
